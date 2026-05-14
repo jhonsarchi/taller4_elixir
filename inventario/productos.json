@@ -1,0 +1,37 @@
+{
+  "1015": {
+    "cantidad": 2,
+    "nombre": "sal",
+    "precio": 2100
+  },
+  "2341": {
+    "cantidad": 12,
+    "nombre": "panela",
+    "precio": 8950
+  },
+  "4015": {
+    "cantidad": 5,
+    "nombre": "azucar",
+    "precio": 4850
+  },
+  "4090": {
+    "cantidad": 4,
+    "nombre": "alfombra",
+    "precio": 50000
+  },
+  "5020": {
+    "cantidad": 8,
+    "nombre": "arroz",
+    "precio": 5050
+  },
+  "5080": {
+    "cantidad": 8,
+    "nombre": "maiz",
+    "precio": 150000
+  },
+  "6035": {
+    "cantidad": 9,
+    "nombre": "aceite",
+    "precio": 235000
+  }
+}
